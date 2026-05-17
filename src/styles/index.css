@@ -82,3 +82,20 @@ body {
     color: #999;
     font-size: 14px;
 }
+
+/* Botón para eliminar todas las tareas */
+.clear-btn {
+    width: 100%;
+    padding: 12px 24px;
+    border: none;
+    border-top: 1px solid #ededed;
+    background: white;
+    color: #999;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Efecto hover del botón limpiar */
+.clear-btn:hover {
+    color: #cc9a9a;
+}

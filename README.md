@@ -1,29 +1,21 @@
-# Aplicación de Todolist usando React
+# Todo List con React + Fetch
 
-Aplicación desarrollada con React que permite crear y eliminar tareas pendientes de forma dinámica.
-
-Las tareas se agregan presionando la tecla `Enter` y pueden eliminarse individualmente al pasar el cursor sobre cada una.
-
-Incluye contador automático de tareas pendientes y mensaje informativo cuando no existen tareas en la lista.
-
----
+Aplicación de lista de tareas desarrollada con React y conectada a una API REST para persistencia de datos.
 
 ## Funcionalidades
 
-- Agregar nuevas tareas presionando `Enter`.
-- Eliminar tareas individualmente.
-- Mostrar botón de eliminación solo al pasar el cursor (`hover`).
-- Mensaje dinámico cuando no existen tareas pendientes.
-- Contador automático de tareas restantes.
-- Uso de entradas controladas con `useState`.
-- Renderizado dinámico con componentes funcionales de React.
+- Crear tareas.
+- Eliminar tareas individuales.
+- Limpiar todas las tareas.
+- Persistencia usando API externa.
+- Carga automática de tareas al iniciar.
 
 ## Cómo ejecutar el proyecto
 
 1. Clona o descarga este repositorio:
 
 ```bash
-$git clone https://github.com/ProyectBlackWolf3005/JoalexisPinto-Aplicaci-n-de-Todolist-usando-React.git
+$git clone https://github.com/ProyectBlackWolf3005/JoalexisPinto-Aplicacion-de-Todolist-usando-React-y-Fetch.git
 ```
 
 2. Desde la terminal:
